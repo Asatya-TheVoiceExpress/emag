@@ -3,7 +3,7 @@
   "tagline": "Truth Takes Time",
   "logo": "logo.png",
   "currency": "INR",
-  "api": "https://script.google.com/macros/s/AKfycbwbL1XIr-AiWJxy2Vi0UhdYYhYmpH6T5_xLlNtutIuVLG6nR4NQNT20Eq2PdE0HgPZ41Q/exec",
+  "api": "",
   "pay": {
     "hearts": true,
     "message": true,
