@@ -3,7 +3,8 @@
   "tagline": "Truth Takes Time",
   "logo": "logo.png",
   "currency": "INR",
-  "api": "https://ve-reader-api.zeffiroh.workers.dev/",
+  "api": "https://api.thevoiceexpress.in/",
+  "files": "",
   "pay": {
     "hearts": true,
     "message": true,
